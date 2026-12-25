@@ -2,10 +2,10 @@
  "meta": {
   "version": "1.1",
   "source": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
-  "last_fetch_utc": "2026-12-24T01:39:38Z",
-  "status": "ok",
-  "stale_reason": null,
-  "stale_since": null
+  "last_fetch_utc": "2026-12-25T01:31:13Z",
+  "status": "stale",
+  "stale_reason": "G1: HTTP 403",
+  "stale_since": "2026-12-25T01:31:13Z"
  },
  "days": [
   {
